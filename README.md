@@ -7,7 +7,7 @@ This project was made for my sister to display her beautiful earrings that usual
 All the different types of hexagons are in the "Hexagon" folder to print. The folder named "Other Prints" has the file for the base, whale, and the ribbon.
 
 ## Tools/Material Needed
-* 6mm x 1mm magnets (volume depends on how many earings you want to hang. the two base hexagons have total of 14 magnets) (Each modular hexagon has 12 magnets)
+* 3mm x 1mm magnets (volume depends on how many earings you want to hang. the two base hexagons have total of 14 magnets) (Each modular hexagon has 12 magnets)
 * A 3D printer
 * Wood color, red color, and blue color filament (Or whatever color you like)
 
